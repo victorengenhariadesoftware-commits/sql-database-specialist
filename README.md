@@ -1,4 +1,4 @@
-# Formação em banco de dados
+# Formação SQL Database Specialist
 Formação em SQL, modelagem de dados, administração e otimização de bancos de dados relacionais.
 
 ## Professor
