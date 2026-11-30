@@ -40,7 +40,10 @@ ao longo dos estudos.
 
 ## Projetos desenvolvidos
 
-*Esta seção será atualizada conforme a realização dos projetos.*
+| Projeto | Competências | Status |
+|---|---|---|
+|---|---|---|
+|---|---|---|
 
 ## Competências adquiridas
 
