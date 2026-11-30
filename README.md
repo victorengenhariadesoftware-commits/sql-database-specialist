@@ -2,7 +2,7 @@
 Formação em SQL, modelagem de dados, administração e otimização de bancos de dados relacionais.
 
 ## Professor
-**Juliana Mascarenhas**
+**Juliana Mascarenhas**\
 Tech Education Specialist\
 @SimplificandoRedes\
 @SimplificandoProgramação
