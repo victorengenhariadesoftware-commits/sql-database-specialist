@@ -30,11 +30,6 @@ ao longo dos estudos.
 
 ### 1. Fundamentos de Banco de Dados
 
-- [ ] Introdução a banco de dados
-- [ ] Sistemas de gerenciamento de banco de dados
-- [ ] Modelagem de dados para banco de dados
-- [ ] Arquitetura de banco de dados
-
 ### 2. Modelo Entidade Relacionamento com Banco de Dados
 
 ### 3. Explorando a Linguagem de Consulta a BD SQL
@@ -61,4 +56,5 @@ durante a formação.*
 Formação em andamento.
 
 ## Autor
+Victor Nóbrega Souto Maior
 
