@@ -1,53 +1,64 @@
+
 # Formação SQL Database Specialist
-Formação em SQL, modelagem de dados, administração e otimização de bancos de dados relacionais.
 
-## Professor
-**Juliana Mascarenhas**\
-Tech Education Specialist\
-@SimplificandoRedes\
-@SimplificandoProgramação
+## Sobre o repositório
 
-Cientista de dados\
-Desenvolvedora Java/Python\
-Me Modelagem Computacional - LNCC
+Este repositório tem como objetivo documentar minha evolução
+durante a Formação SQL Database Specialist, reunindo os
+conhecimentos adquiridos e as atividades desenvolvidas
+ao longo dos estudos.
 
-------------------------------------------------------------------------------------------------------
-## Objetivo
+## Informações da formação
+
+- **Plataforma:** DIO
+- **Instrutora:** Juliana Mascarenhas
+- **Data de início:** 30/11/2026
+- **Status:** Em andamento
+
+## Objetivos
+
 - Interpretação e extração de dados;
-- Manutenção dos métodos e procedures;
-- Construção de banco de dados;
-- Modelagem de banco de dados.
+- Manutenção de métodos e procedures;
+- Construção de bancos de dados;
+- Modelagem de bancos de dados.
 
-## Percurso
+## Tecnologias e ferramentas
+
+*Esta seção será atualizada conforme o avanço da formação.*
+
+## Percurso da formação
+
 ### 1. Fundamentos de Banco de Dados
-- Introdução a banco de dados;
-- Sistemas de gerenciamento de banco de dados;
-- Modelagem de dados para banco de dados;
-- Arquitetura de banco de dados.
+
+- [ ] Introdução a banco de dados
+- [ ] Sistemas de gerenciamento de banco de dados
+- [ ] Modelagem de dados para banco de dados
+- [ ] Arquitetura de banco de dados
 
 ### 2. Modelo Entidade Relacionamento com Banco de Dados
-- Fundamentos de modelagem e projeto de BD;
-- Modelo de entidade relacionamento com BD;
-- Modelo relacionamento de entidade aprimoramento com BD;
-- Desafios de Projeto: Modelagem conceitual.
 
 ### 3. Explorando a Linguagem de Consulta a BD SQL
-- Modelo relacional e mapeamento do ER com BD;
-- Primeiros passos com SQL;
-- Explorando queries com SQL;
-- Criando queries com funções de cláusulas de agrupamento;
-- Agrupamento registros de tabelas com JOIN e Statement;
-- Desafios de Projeto: Projeto lógico de banco de dados.
 
 ### 4. Técnicas Avançadas em Banco de Dados
-- Personalizando acessos com views;
-- Explorando cláusulas DDL e Schema em banco de dados;
-- Explorando lógica de programação com SQL dinâmico;
-- Overview sobre automação de processos com triggers;
-- Fundamentos de indexação em SGBDs com MySQL;
-- Normalização de banco de dados.
 
-### 5. Trabalhando com Transações, Controle de Correspondência e Técnicas de Recuperação de banco de dados no MySQL
-- Trabalhando com transações de em banco de dados no MySQL;
-- Técnicas de controle de correspondência para transações simultâneas de banco de dados com foco em MySQL;
-- Técnicas de recuperação em dados de banco de dados com MySQL.
+### 5. Transações, Controle de Concorrência e Recuperação de Dados
+
+## Projetos desenvolvidos
+
+*Esta seção será atualizada conforme a realização dos projetos.*
+
+## Competências adquiridas
+
+*Esta seção será atualizada conforme o avanço dos estudos.*
+
+## Aprendizados e desafios
+
+*Registro dos principais aprendizados e desafios encontrados
+durante a formação.*
+
+## Certificado
+
+Formação em andamento.
+
+## Autor
+
